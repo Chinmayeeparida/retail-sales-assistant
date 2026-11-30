@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# private data: real store names, raw files
+clean_sales_named.csv
+store_map.csv
+clean_sales.zip
+*.xlsx
+
+# Python
+__pycache__/
